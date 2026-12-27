@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/octopusreview/octopus/db9416d102d1ee145c69711e4abe6128c69694e9/apps/web/public/octopus-logo.png" width="72" alt="Octopus" />
+  <img src="https://raw.githubusercontent.com/octopusreview/octopus/b1fd25aa2e403e0bcccbba3717c7ba393e35b7d1/apps/web/public/brand/mergwell-mark.png" width="72" alt="Mergwell" />
 </p>
 
 # Give your AI this prompt. Let it handle the rest.
 
-Paste the prompt below into the AI coding session you already use for your project. Your agent handles Octopus setup: installing `octp`, indexing the repository and running the analysis. It brings you the links for any approvals it needs along the way.
+Paste the prompt below into the AI coding session you already use for your project. Your agent handles Mergwell setup: installing `octp`, indexing the repository and running the analysis. It brings you the links for any approvals it needs along the way.
 
-Octopus reviews pull requests using indexed code, team standards and repository rules. Findings and suggested fixes appear in GitHub, GitLab, Bitbucket and Forgejo.
+Mergwell reviews pull requests using indexed code, team standards and repository rules. Findings and suggested fixes appear in GitHub, GitLab, Bitbucket and Forgejo.
 
-For Forgejo, [choose your connection](https://octopus-review.ai/docs/integrations#forgejo): Octopus Cloud with public HTTPS, Octopus Cloud with a local connector for private LAN/VPN access, or self-hosted Octopus with direct network access. Both Cloud options send code and review context to Octopus Cloud and your configured AI services. The native agent setup below is for GitHub repositories.
+For Forgejo, [choose your connection](https://octopus-review.ai/docs/integrations#forgejo): Mergwell Cloud with public HTTPS, Mergwell Cloud with a local connector for private LAN/VPN access, or self-hosted Mergwell with direct network access. Both Cloud options send code and review context to Mergwell Cloud and your configured AI services. The native agent setup below is for GitHub repositories.
 
-**[Copy the AI prompt](#give-this-prompt-to-your-ai)** · **[Install the CLI](#review-from-your-terminal)** · **[Octopus Cloud](https://octopus-review.ai/login)** · **[Self-host](https://octopus-review.ai/docs/self-hosting)**
+**[Copy the AI prompt](#give-this-prompt-to-your-ai)** · **[Install the CLI](#review-from-your-terminal)** · **[Mergwell Cloud](https://octopus-review.ai/login)** · **[Self-host](https://octopus-review.ai/docs/self-hosting)**
 
 ## Give this prompt to your AI
 
 Paste this into Codex, Claude Code or another coding agent with terminal access, inside the repository you want to work on:
 
 ```text
-Set up Octopus for this repository and use its CLI to do the work.
+Set up Mergwell for this repository and use its CLI to do the work.
 
 Read https://octopus-review.ai/docs/cli for the current instructions.
 Install the standalone octp CLI for this machine if it is missing.
@@ -39,17 +39,15 @@ Ask me only when you need access or a decision you cannot infer.
 Report what completed and any remaining blocker.
 ```
 
-For example, paste this prompt into your existing Codex session and let it set up Octopus for the current project. The agent brings you the links for sign-in, GitHub App authorisation and repository access when needed. Complete the approval, then let it continue with indexing and analysis. You should not have to find settings pages or relay commands between tools.
+For example, paste this prompt into your existing Codex session and let it set up Mergwell for the current project. The agent brings you the links for sign-in, GitHub App authorisation and repository access when needed. Complete the approval, then let it continue with indexing and analysis. You should not have to find settings pages or relay commands between tools.
 
 ## See the review, then the fix
-
-[![An Octopus inline review showing the finding, explanation and suggested code change](https://raw.githubusercontent.com/octopusreview/octopus/db9416d102d1ee145c69711e4abe6128c69694e9/docs/screenshots/pr-finding.png)](https://github.com/octopusreview/octopus/pull/744#discussion_r3775719896)
 
 *A real review from [public PR #744](https://github.com/octopusreview/octopus/pull/744#discussion_r3775719896), with the [fix confirmed by the author](https://github.com/octopusreview/octopus/pull/744#discussion_r3775726260). Screenshot captured 11 September 2026.*
 
 ### Scores with the reasoning attached
 
-[![Octopus review category scores with notes explaining each score and an overall score of 4 out of 5](https://raw.githubusercontent.com/octopusreview/.github/6860715ee2af85f2de7f73476196df4910c24f40/profile/images/review-scores.png)](https://github.com/octopusreview/octopus/pull/744#issuecomment-5281010601)
+[![Mergwell review category scores with notes explaining each score and an overall score of 4 out of 5](https://raw.githubusercontent.com/octopusreview/.github/6860715ee2af85f2de7f73476196df4910c24f40/profile/images/review-scores.png)](https://github.com/octopusreview/octopus/pull/744#issuecomment-5281010601)
 
 *Category scores from the same [public review](https://github.com/octopusreview/octopus/pull/744#issuecomment-5281010601), captured 11 September 2026.*
 
@@ -83,11 +81,11 @@ To request a pull request review, use `octp review --pr <number-or-url>`.
 
 Follow the [CLI guide](https://octopus-review.ai/docs/cli) for authentication, commands and configuration, or [inspect the installer source](https://github.com/octopusreview/octopus/tree/master/apps/cli/install).
 
-## Two ways to use Octopus
+## Two ways to use Mergwell
 
-| Octopus Cloud | Octopus Self-hosted |
+| Mergwell Cloud | Mergwell Self-hosted |
 | --- | --- |
-| Managed hosting for Octopus. Give your agent the setup prompt above. | Run Octopus on your own infrastructure with Docker Compose and your chosen AI providers. |
+| Managed hosting for Mergwell. Give your agent the setup prompt above. | Run Mergwell on your own infrastructure with Docker Compose and your chosen AI providers. |
 | [Start with Cloud](https://octopus-review.ai/docs/getting-started) · [Pricing](https://octopus-review.ai/docs/pricing) | [Self-hosting guide](https://octopus-review.ai/docs/self-hosting) · [Source and license](https://github.com/octopusreview/octopus) |
 
 ## Built around your team's code
